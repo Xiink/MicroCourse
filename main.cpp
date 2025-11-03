@@ -15,6 +15,7 @@ double calculateAverage(const vector<int> &numbers)
 
 int main()
 {
+    cout << "Test" << endl;
     vector<int> data = {10, 20, 30, 40, 50};
     cout << "平均值: " << calculateAverage(data) << endl;
     return 0;
