@@ -10,6 +10,7 @@ double calculateAverage(const vector<int> &numbers)
     {
         sum += numbers[i];
     }
+    cout << "總和: " << sum << endl;
     return static_cast<double>(sum) / numbers.size();
 }
 
