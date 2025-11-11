@@ -6,7 +6,7 @@ using namespace std;
 double calculateAverage(const vector<int> &numbers)
 {
     int sum = 0;
-    for (int i = 0; i <= numbers.size(); i++)
+    for (size_t i = 0; i < numbers.size(); ++i)
     {
         sum += numbers[i];
     }
@@ -16,6 +16,7 @@ double calculateAverage(const vector<int> &numbers)
 int main()
 {
     vector<int> data = {10, 20, 30, 40, 50};
-    cout << "平均值: " << calculateAverage(data) << endl;
+    double average = calculateAverage(data);
+    cout << "Average: " << average << endl;
     return 0;
 }
